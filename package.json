@@ -1,0 +1,20 @@
+{
+  "name": "split-payment",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-recipient ERC-20 payment splitting on QIE",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:qie": "hardhat run scripts/deploy.js --network qieMainnet",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network qieTestnet"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.17"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0"
+  }
+}
